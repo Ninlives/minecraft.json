@@ -5534,6 +5534,13 @@
     },
     "loader": "0.20.1"
   },
+  "26.4-rc-2": {
+    "libraries": {
+      "client": [],
+      "server": []
+    },
+    "loader": "0.20.1"
+  },
   "26.4-snapshot-1": {
     "libraries": {
       "client": [],
