@@ -5625,6 +5625,20 @@
     },
     "loader": "0.20.1"
   },
+  "26.4.1-rc-2": {
+    "libraries": {
+      "client": [],
+      "server": []
+    },
+    "loader": "0.20.1"
+  },
+  "26.4.1-rc-3": {
+    "libraries": {
+      "client": [],
+      "server": []
+    },
+    "loader": "0.20.1"
+  },
   "26w14a": {
     "libraries": {
       "client": [],
